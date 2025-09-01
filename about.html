@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Heartfelt Hues</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #ffe6f2;
+      font-family: Arial, sans-serif;
+    }
+    /* Header */
+    header {
+      background-color: white;
+      color:#000;
+      padding: 10px 30px;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 15px;
+    }
+    .nav-link:hover{
+        color:#ff4da6;
+    }
+    .navbar-nav .nav-link.active {
+      color: #ff4da6;
+      font-weight: bold;
+    }
+    .btn-login {
+      background: #ff4da6;
+      color: #fff;
+      border-radius: 25px;
+      padding: 6px 20px;
+      border: none;
+      font-weight: 500;
+    }
+    .icon-btn {
+      background: none;
+      border: none;
+      margin-left: 10px;
+      font-size: 1.2rem;
+    }
+    .icon-btn:hover{
+        color:#ff4da6;
+    }
+
+    /* About Section */
+    .about-section {
+      padding: 60px 0;
+    }
+    .about-section h2 {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 30px;
+      color: #000;
+    }
+    .about-section p {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #222;
+      margin-bottom: 20px;
+    }
+    .about-images img {
+      width: 50%;
+      height: 28vh;
+      border-radius: 12px;
+      margin-bottom: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    }
+    .about-images img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    a{
+      text-decoration: none;
+      color:white;
+    }
+    /* Hide FAQ section initially */
+    #faqpage {
+      display: none;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="images.html/pngtree-pink-glowing-gift-box-outlined-png-image_10202782 - Copy.png" alt="Logo">
+          <span class="ms-2 fw-bold text-pink" style="color:#e75480;font-size:1.3rem;">Heartfelt Hues</span>
+        </a>
+        <!-- Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Nav links -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contactpage.html">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Login + Icons -->
+        <div class="d-flex align-items-center">
+          <a href="Login.html"><button class="btn-login">Login</button></a>
+          <a href="loginaccount page.html"><button class="icon-btn"><i class="bi bi-person"></i></button></a>
+          <a href="cartpage.html"><button class="icon-btn"><i class="bi bi-bag"></i></button></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="container">
+      <h2>About Us</h2>
+      <div class="row">
+        <!-- Left Content -->
+        <div class="col-md-7">
+          <p>
+            At IGP, we understand that every relationship carries a unique feeling, 
+            and gifts are the perfect way to express those emotions. Whether it's a special occasion like Valentine’s Day, 
+            New Year’s, Diwali, or a personal milestone like birthdays and anniversaries, 
+            we offer a curated collection to help you say what your heart feels.
+          </p>
+          <p>
+            With over 20 million gifts delivered, we offer a wide range of gifts, hampers, personalized products, cakes, 
+            and flowers, designed to make every moment unforgettable. Our fast delivery options, including Same-Day, 30-Minute, 
+            and 60-Minute Delivery, ensure your gifts reach their destination on time, whether across India or internationally in over 150 countries.
+          </p>
+          <p>
+            We’re not just about physical gifts—we specialize in creating emotional connections. With a dedicated team across India—serving cities like 
+            Mumbai, Delhi, Bangalore, Hyderabad, Kolkata, Lucknow, Jaipur, and Pune—as well as operations in Singapore and the Middle East, 
+            we ensure that every gift is delivered with speed, care, and a personal touch.
+          </p>
+        </div>
+        <!-- Right Images -->
+        <div class="col-md-5 about-images">
+  <div class="row mb-3">
+    <div class="col-12">
+      <img src="images.html/p-you-and-me-forever-led-lamp-personalized-anniversary-240714-m.webp" alt="Gift 1">
+    </div>
+  </div>
+  <div class="row mb-3">
+    <div class="col-12">
+      <img src="images.html/beautiful-pink-roses-glass-vase-arrangement_1 - Copy.webp" alt="Gift 2">
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+  </section>
+  <!-- Vision Section -->
+<section class="vision-section py-5" style="background-color:#fcd6f0;">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- Left Text -->
+      <div class="col-md-6">
+        <h5 class="fw-bold">VISION</h5>
+        <p>To make the world a joyful place and enrich relationships</p>
+      </div>
+      <!-- Right Images -->
+      <div class="col-md-6">
+        <div class="row g-3">
+          <div class="col-6">
+            <img src="images.html/p-happy-birthday-personalized-led-crystal-cube-284940-m - Copy.webp" class="img-fluid rounded" alt="Gift Cake">
+          </div>
+          <div class="col-6">
+            <img src="images.html/magic-of-love-floral-arrangement_2 - Copy.webp" class="img-fluid rounded" alt="Flower Bouquet">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer text-white pt-5" style="background-color:#ff4da6;">
+  <div class="container">
+
+    <!-- Top Row: Shipping & Return -->
+    <div class="row text-center mb-4">
+      <div class="col-md-6 mb-3 mb-md-0">
+        <i class="bi bi-truck fs-2"></i>
+        <h6 class="mt-2 fw-bold">Fast Shipping</h6>
+        <p class="mb-0">Fast shipping on all orders</p>
+      </div>
+      <div class="col-md-6">
+        <i class="bi bi-arrow-counterclockwise fs-2"></i>
+        <h6 class="mt-2 fw-bold">Easy Return</h6>
+        <p class="mb-0">We will arrange pickup if the product is defected or damaged</p>
+      </div>
+    </div>
+
+    <hr class="border-light">
+
+    <!-- Middle Row: Footer Links -->
+    <div class="row text-center text-md-start">
+      
+      <!-- Subscribe -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Subscribe</h6>
+        <p>Stay connected with our newest arrival</p>
+        <form class="d-flex flex-column">
+          <input type="email" class="form-control mb-2" placeholder="Email">
+          <button class="btn btn-light btn-sm fw-bold" type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="privacypage.html" class="text-white text-decoration-none">Privacy Policy</a></li>
+          <li><a href="terms&condition.html" class="text-white text-decoration-none">Terms & Conditions</a></li>
+          <li><a href="trackpage.html" class="text-white text-decoration-none">Track My Order</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Manage Account</a></li>
+        </ul>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="index.html#faqpage" class="text-white text-decoration-none">FAQ</a></li>
+          <li><a href="contactpage.html" class="text-white text-decoration-none">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Categories -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="birthdaypage.html" class="text-white text-decoration-none">Birthday</a></li>
+          <li><a href="anniversarypage.html" class="text-white text-decoration-none">Anniversary</a></li>
+          <li><a href="weddingpage.html" class="text-white text-decoration-none">Wedding</a></li>
+          <li><a href="home-living page.html" class="text-white text-decoration-none">Home & Living</a></li>
+          <li><a href="corporatepage.html" class="text-white text-decoration-none">Corporate</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Contact</h6>
+        <p class="mb-1"><i class="bi bi-telephone"></i> 9087654321</p>
+        <p class="mb-1"><i class="bi bi-envelope"></i> hi@hearty.com</p>
+        <h6 class="fw-bold mt-3">Follow us</h6>
+        <a href="#" class="text-white me-2"><i class="bi bi-facebook fs-5"></i></a>
+        <a href="#" class="text-white me-2"><i class="bi bi-twitter fs-5"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-instagram fs-5"></i></a>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center py-3 mt-3 border-top">
+      <p class="mb-0">Copyrights © 2014 Heartfelt Hues. All rights reserved.</p>
+    </div>
+
+  </div>
+</footer>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const faqSection = document.getElementById("faqpage");
+
+    // Hide FAQ by default
+    faqSection.style.display = "none";
+
+    // If URL contains #faqpage, show FAQ
+    if (window.location.hash === "#faqpage") {
+      faqSection.style.display = "block";
+      faqSection.scrollIntoView({ behavior: "smooth" });
+    }
+  });
+</script>
+
+  
+  <!-- Bootstrap Icons -->
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

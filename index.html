@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heartfelt House</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+     body {
+      background-color: #ffe6f2;
+      font-family: Arial, sans-serif;
+    }
+
+   /* Header */
+    header {
+      background-color: white;
+      color:#000;
+      padding: 10px 30px;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 15px;
+    }
+    .nav-link:hover{
+        color:#ff4da6;
+    }
+    .navbar-nav .nav-link.active {
+      color: #ff4da6;
+      font-weight: bold;
+    }
+    .btn-login {
+      background: #ff4da6;
+      color: #fff;
+      border-radius: 25px;
+      padding: 6px 20px;
+      border: none;
+      font-weight: 500;
+    }
+    .icon-btn {
+      background: none;
+      border: none;
+      margin-left: 10px;
+      font-size: 1.2rem;
+    }
+    .icon-btn:hover{
+        color:#ff4da6;
+    }
+    /* Hero Section */
+    .hero {
+      background: url('images.html/485202-download-wallpaper-pink-tulips-spring-bouquet-beautiful-pink-flowers-tulips-for-desktop-with-resolution-2880x1800-high-quality-hd-picture-wallpaper - Copy.jpg') no-repeat center/cover;
+      text-align: center;
+      color: #000;
+      padding: 60px 20px;
+      position: relative;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      text-align: start;
+    }
+
+    .img1 {
+      width: 120px;
+      
+      
+    }
+    .img2{
+        width:90px;
+        margin:-29px;
+    }
+
+    .hero .celebrate-btn {
+      background: linear-gradient(#ff69b4, #e3a9bc);
+      margin-right: 1150px;
+
+      border: none;
+      padding: 12px 28px;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      color: #fff;
+  
+    }
+
+    .celebrate-btn:hover {
+      background: linear-gradient(#e2a3b8, #ff69b4);
+    }
+
+    /* Categories */
+    .categories {
+      text-align: center;
+      padding: 40px 20px;
+      background: #fde9f3;
+    }
+
+    .categories h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .category-list {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .category-item {
+      text-align: center;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .category-item img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border: 3px solid #fff;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+    }
+
+        /* Why Choose Us Section */
+    .why {
+      text-align: center;
+      padding: 50px 20px;
+      background: #fde9f3;
+    }
+
+    .why h2 {
+      font-size: 24px;
+      margin-bottom: 40px;
+    }
+
+    .why-content {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .why-left {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .why-box {
+      background: #f48fb1;
+      color: #000;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 270px;
+    }
+
+    .why-box img {
+      width: 25px;
+    }
+
+    .why-right {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 400px;
+    }
+
+    .why-right img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .img3
+    {
+        width:150px;
+        height:100px;
+        
+    }
+     /* Featured */
+    .featured {
+      text-align: center;
+      padding: 50px 20px;
+      background: #fde9f3;
+    }
+
+    .featured h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .featured-list {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .featured-card {
+      background: #fff;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+      overflow: hidden;
+      transition: 0.3s;
+      text-align: left;
+    }
+
+    .featured-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      font-size: 15px;
+      margin: 8px 0;
+    }
+
+    .price {
+      font-size: 16px;
+      font-weight: bold;
+      margin: 5px 0;
+    }
+
+    .rating {
+      font-size: 14px;
+      color: #ff9800;
+      margin-bottom: 5px;
+    }
+
+    .tag {
+      font-size: 12px;
+      color:#e01194;
+    }
+
+    .details-btn {
+      background: #e01194;
+      color: #fff;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .details-btn:hover {
+      background: #ee4dc0;
+    }
+    /* FAQ Section */
+.faq-section {
+  background: #ffe6f0;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.faq-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.faq-container {
+  max-width: 700px;
+  margin: auto;
+  text-align: left;
+}
+
+.faq-item {
+  margin-bottom: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 15px;
+  background: #fff;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+  position: relative;
+}
+
+.faq-question .plus {
+  position: absolute;
+  right: 15px;
+  font-size: 20px;
+}
+
+.faq-answer {
+  display: none;
+  padding: 15px;
+  background: #f8f8f8;
+  font-size: 14px;
+}
+    h2 {
+      font-size: 26px;
+      font-weight: bold;
+      margin: 40px 0 30px 0;
+      text-align: center;
+    }
+
+    .testimonial-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+      margin-bottom: 50px;
+    }
+
+    .row2 {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .card {
+      width: 280px;
+      min-height: 160px;
+      padding: 20px;
+      color: white;
+      text-align: left;
+      position: relative;
+      font-size: 14px;
+      line-height: 1.5em;
+      font-weight: 500;
+
+      background: linear-gradient(135deg, #ff3399, #ff66cc);
+      border-radius: 15px;
+
+      /* RIGHT SIDE OPEN C SHAPE */
+      clip-path: path("M0,0 H230 C280,40 280,120 230,160 H0 Z");
+
+      box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .stars {
+      color: gold;
+      font-size: 14px;
+      margin-left: 8px;
+    }
+
+    .card p {
+      margin-top: 10px;
+    }
+
+/* Abroad Section */
+.abroad {
+  text-align: center;
+  padding: 40px 20px;
+  background: #fff0f5;
+}
+
+.abroad h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.countries {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.countries div {
+  text-align: center;
+}
+
+.countries img {
+  width: 120px;
+  height: 90px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+.countries p {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.category-item a{
+  text-decoration: none;
+  color:#000;
+
+}
+.category-item-active{
+  color:#e01194;
+}
+.category-item a:hover{
+  color:#e01194;
+}
+
+</style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="images.html/pngtree-pink-glowing-gift-box-outlined-png-image_10202782 - Copy.png" alt="Logo">
+          <span class="ms-2 fw-bold text-pink" style="color:#e75480;font-size:1.3rem;">Heartfelt Hues</span>
+        </a>
+        <!-- Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Nav links -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contactpage.html">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Login + Icons -->
+        <div class="d-flex align-items-center">
+          <a href="Login.html"><button class="btn-login">Login</button></a>
+          <a href="loginaccount page.html"><button class="icon-btn"><i class="bi bi-person"></i></button></a>
+          <a href="cartpage.html"><button class="icon-btn"><i class="bi bi-bag"></i></button></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Sweet Surprises <br> Big Smiles</h1>
+    <img src="images.html/pngtree-pink-glowing-gift-box-outlined-png-image_10202782 - Copy.png" class="img1" alt="Gift">
+    <img src="images.html/pngtree-pink-glowing-gift-box-outlined-png-image_10202782 - Copy.png" class="img2" alt="Gift">
+    <br>
+    <button class="celebrate-btn">Celebrate Now</button>
+  </div>
+
+  <!-- Categories -->
+  <div class="categories">
+    <h2>Categories</h2>
+    <div class="category-list">
+      <div class="category-item">
+        <a href="birthdaypage.html"><img src="images.html/Birthday_Desk-28-03 - Copy.webp" alt="Birthday">
+        <p>Birthday</p></a>
+      </div>
+      <div class="category-item">
+        <a href="anniversarypage.html"><img src="images.html/Anniversary_desk_10-03-2025 - Copy.webp" alt="Anniversary">
+        <p>Anniversary</p></a>
+      </div>
+      <div class="category-item">
+        <a href="weddingpage.html"><img src="images.html/wedding homepage.jpeg" alt="Wedding">
+        <p>Wedding</p></a>
+      </div>
+      <div class="category-item">
+        <a href="home-living page.html"><img src="images.html/home and living 2nd.png" alt="Home & Living">
+        <p>Home & Living</p></a>
+      </div>
+      <div class="category-item">
+        <a href="corporatepage.html"><img src="images.html/corporate.png" alt="Corporate">
+        <p>Corporate</p></a>
+      </div>
+    </div>
+  </div>
+<!-- Why Choose Us -->
+  <div class="why">
+    <h2>Why Choose Us</h2>
+    <div class="why-content">
+      <!-- Left Side -->
+      <div class="why-left">
+        <div class="why-box">
+          Unique Designs Crafted with love
+          <img src="images.html/ribbon.png" alt="Bow">
+        </div>
+        <div class="why-box">
+          Personalized gift for special moments
+          <img src="images.html/ribbon.png" alt="Bow">
+        </div>
+        <div class="why-box">
+          Expert team dedicated to your needs
+          <img src="images.html/ribbon.png" alt="Bow">
+        </div>
+        <div class="why-box">
+          Fast and reliable Shipping
+          <img src="images.html/ribbon.png" alt="Bow">
+        </div>
+        <div class="why-box">
+          100% Satisfaction Guarantee
+          <img src="images.html/ribbon.png" alt="Bow">
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="why-right">
+        <img src="images.html/Combo-15-Banner--1080x1080 - Copy.jpg" alt="Gift Mug">
+        <img src="images.html/il_1588xN.2943286047_hprh - Copy.avif" alt="custom frame">
+        <img src="images.html/OIP (47) - Copy.jpeg" class="img3">
+      </div>
+    </div>
+  </div>
+<!-- Featured Section -->
+  <div class="featured">
+    <h2>Featured</h2>
+    <div class="featured-list">
+      
+      <!-- Card 1 -->
+      <div class="featured-card">
+        <img src="images.html/p-desk-calendar-with-wooden-stand-personalized-265441-m - Copy.webp" alt="Desk Calendar">
+        <div class="card-content">
+          <h3>Personalized desk Calander</h3>
+          <p class="price">Rs.1025</p>
+          <p class="rating">4.8 ⭐</p>
+          <p class="tag">📝 Personalizable</p>
+          <p class="tag">🚚 Same day Delivery</p>
+          <button class="details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="featured-card">
+        <img src="images.html/Flowers_Squircle_(2) - Copy.webp" alt="Bouquet">
+        <div class="card-content">
+          <h3>Personalized Bouquet with Cake</h3>
+          <p class="price">Rs.1050</p>
+          <p class="rating">4.8 ⭐</p>
+          <p class="tag">📝 Personalizable</p>
+          <p class="tag">🚚 Same day Delivery</p>
+          <button class="details-btn">View Details</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="featured-card">
+        <img src="images.html/p-mr-and-mrs-passport-cover-set-of-2-398274-m - Copy.webp" alt="Passport Cover">
+        <div class="card-content">
+          <h3>Personalized Passport Cover</h3>
+          <p class="price">Rs.750</p>
+          <p class="rating">4.8 ⭐</p>
+          <p class="tag">📝 Personalizable</p>
+          <p class="tag">🚚 Same day Delivery</p>
+          <button class="details-btn">View Details</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ Section -->
+<section class="faq-section" id="faqpage">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-container">
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you deliver only India or overseas?
+        <span class="plus">+</span>
+      </button>
+      <div class="faq-answer">Yes, we deliver across India and selected overseas locations.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Can I choose the delivery time?
+        <span class="plus">+</span>
+      </button>
+      <div class="faq-answer">Yes, you can choose a preferred delivery time at checkout.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How to Track my order?
+        <span class="plus">+</span>
+      </button>
+      <div class="faq-answer">You can track your order using the tracking ID sent via email/SMS.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What are the delivery charges?
+        <span class="plus">+</span>
+      </button>
+      <div class="faq-answer">Delivery charges vary by location and product type.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What are the different modes of delivery?
+        <span class="plus">+</span>
+      </button>
+      <div class="faq-answer">We provide standard, express, and same-day delivery options.</div>
+    </div>
+  </div>
+</section>
+
+<h2>What Our happy Customers Say</h2>
+
+  <div class="testimonial-container">
+
+    <!-- Row 1 -->
+    <div class="row2">
+      <div class="card">
+        <h3>Clara <span class="stars">★★★★★</span></h3>
+        <p>Keep up your good work. I love his experience</p>
+      </div>
+      <div class="card">
+        <h3>Vincy <span class="stars">★★★★★</span></h3>
+        <p>The flowers are really fragrant and I love the quality</p>
+      </div>
+      <div class="card">
+        <h3>Anu <span class="stars">★★★★★</span></h3>
+        <p>Order delivered on time good service.</p>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="row2">
+      <div class="card">
+        <h3>Ajay <span class="stars">★★★★★</span></h3>
+        <p>They are doing good job and This always be my most favourite</p>
+      </div>
+      <div class="card">
+        <h3>Anand <span class="stars">★★★★★</span></h3>
+        <p>On time delivery and product quality also good</p>
+      </div>
+    </div>
+
+  </div>
+<!-- Send Gifts To Abroad Section -->
+<section class="abroad">
+  <h2>Send Gifts To Abroad</h2>
+  <div class="countries">
+    <div>
+      <img src="images.html/USA.jpeg" alt="USA">
+      <p>USA</p>
+    </div>
+    <div>
+      <img src="images.html/Australia - Copy.jpg" alt="Australia">
+      <p>Australia</p>
+    </div>
+    <div>
+      <img src="images.html/UAE.jpeg" alt="UAE">
+      <p>UAE</p>
+    </div>
+    <div>
+      <img src="images.html/singapore.jpeg" alt="Singapore">
+      <p>Singapore</p>
+    </div>
+    <div>
+      <img src="images.html/germany.jpeg" alt="Germany">
+      <p>Germany</p>
+    </div>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="footer text-white pt-5" style="background-color:#ff4da6;">
+  <div class="container">
+
+    <!-- Top Row: Shipping & Return -->
+    <div class="row text-center mb-4">
+      <div class="col-md-6 mb-3 mb-md-0">
+        <i class="bi bi-truck fs-2"></i>
+        <h6 class="mt-2 fw-bold">Fast Shipping</h6>
+        <p class="mb-0">Fast shipping on all orders</p>
+      </div>
+      <div class="col-md-6">
+        <i class="bi bi-arrow-counterclockwise fs-2"></i>
+        <h6 class="mt-2 fw-bold">Easy Return</h6>
+        <p class="mb-0">We will arrange pickup if the product is defected or damaged</p>
+      </div>
+    </div>
+
+    <hr class="border-light">
+
+    <!-- Middle Row: Footer Links -->
+    <div class="row text-center text-md-start">
+      
+      <!-- Subscribe -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Subscribe</h6>
+        <p>Stay connected with our newest arrival</p>
+        <form class="d-flex flex-column">
+          <input type="email" class="form-control mb-2" placeholder="Email">
+          <button class="btn btn-light btn-sm fw-bold" type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="privacypage.html" class="text-white text-decoration-none">Privacy Policy</a></li>
+          <li><a href="terms&condition.html" class="text-white text-decoration-none">Terms & Conditions</a></li>
+          <li><a href="trackpage.html" class="text-white text-decoration-none">Track My Order</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Manage Account</a></li>
+        </ul>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="#faqpage" class="text-white text-decoration-none">FAQ</a></li>
+          <li><a href="contactpage.html" class="text-white text-decoration-none">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Categories -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="birthdaypage.html" class="text-white text-decoration-none">Birthday</a></li>
+          <li><a href="anniversarypage.html" class="text-white text-decoration-none">Anniversary</a></li>
+          <li><a href="weddingpage.html" class="text-white text-decoration-none">Wedding</a></li>
+          <li><a href="home-living page.html" class="text-white text-decoration-none">Home & Living</a></li>
+          <li><a href="corporatepage.html" class="text-white text-decoration-none">Corporate</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Contact</h6>
+        <p class="mb-1"><i class="bi bi-telephone"></i> 9087654321</p>
+        <p class="mb-1"><i class="bi bi-envelope"></i> hi@hearty.com</p>
+        <h6 class="fw-bold mt-3">Follow us</h6>
+        <a href="#" class="text-white me-2"><i class="bi bi-facebook fs-5"></i></a>
+        <a href="#" class="text-white me-2"><i class="bi bi-twitter fs-5"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-instagram fs-5"></i></a>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center py-3 mt-3 border-top">
+      <p class="mb-0">Copyrights © 2014 Heartfelt Hues. All rights reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+   
+ // Simple FAQ Toggle
+    const faqButtons = document.querySelectorAll(".faq-question");
+    faqButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        btn.classList.toggle("active");
+        let answer = btn.nextElementSibling;
+        if (answer.style.display === "block") {
+          answer.style.display = "none";
+        } else {
+          answer.style.display = "block";
+        }
+      });
+    });
+  </script>
+
+  <!-- Bootstrap Icons -->
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+</body>
+</html>

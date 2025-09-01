@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sign Up</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<style>
+  :root{
+    --bg-page:black;          
+    --card-bg:#ffe6f2;          
+    --left-bg:#ffe6f2;          
+    --btn:#ff2b93;              
+    --btn-hover:#e00076;
+    --text:#111;
+    --muted:#8c8c8c;
+    --shadow:0 8px 18px rgba(0,0,0,.18);
+    --img-shadow:0 6px 14px rgba(0,0,0,.25);
+    --w:920px;                 
+    --h:620px;                  
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0; 
+    background:var(--bg-page);
+    min-height:100vh; 
+    display:grid; 
+    place-items:center;
+    font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  }
+
+  .frame{
+    width:var(--w); 
+    height:var(--h); 
+    display:flex; 
+    overflow:hidden;
+    border-radius:10px; 
+    background:#fff; 
+    box-shadow:var(--shadow);
+  }
+
+  
+  .left{
+    position:relative; 
+    width:48%; 
+    background:var(--left-bg);
+    padding:16px 12px 16px 16px;
+  }
+
+  
+  .piece{
+    position:absolute; 
+    object-fit:cover; 
+    border:4px solid #fff;
+    box-shadow:var(--img-shadow); 
+    background:#ddd;
+    /* octagon base (regular “full” shape) */
+    clip-path:polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%);
+  }
+  /* half octagon (flat top; slanted down — as in your screenshot) */
+  .half{
+    clip-path:polygon(0 0, 100% 0, 100% 70%, 70% 100%, 0 100%);
+  }
+
+  /* 1) BIG GIFT (top-left) */
+  .gift-big{
+    width:188px; 
+    height:188px; 
+    left:8px; 
+    top:-10px;
+  }
+  /* 2) SMALL GIFT (just below & close to big one) */
+  .gift-small{
+    width:138px; 
+    height:138px; 
+    left:148px; 
+    top:48px;
+  }
+  /* 3) CAKE (top row, right; half-octagon downward) */
+  .cake{
+    width:230px; 
+    height:168px; 
+    left:230px; 
+    top:6px; 
+  }
+  /* 4) FLOWERS (second row, left) */
+  .flowers{
+    width:170px; 
+    height:210px; 
+    left:80px; 
+    top:150px;
+  }
+  /* 5) PHOTO BOX (second row, center-right) */
+  .photobox{
+    width:180px; 
+    height:170px; 
+    left:220px; 
+    top:162px;
+  }
+  /* 6) TV CLOCK (third row, center-left) */
+  .tv{
+    width:180px; 
+    height:160px; 
+    left:170px; 
+    top:304px;
+  }
+  /* 7) BLUE TRANSPARENT BOX (bottom-left corner) */
+  .bluebox{
+    width:150px; 
+    height:190px; 
+    left:0px; 
+    bottom:-10px;
+  }
+
+  /* RIGHT SIDE (form card) */
+  .right{
+    width:52%; 
+    background:var(--card-bg);
+    display:flex; 
+    flex-direction:column; 
+    align-items:center;
+    padding:36px 38px;
+  }
+
+  .logo{
+    display:flex; 
+    align-items:center; 
+    gap:8px; 
+    color:#ff2b93;
+    font-weight:700; 
+    font-size:20px; 
+    margin-bottom:8px;
+  }
+  .logo i{font-size:22px}
+
+  h2{
+    margin:4px 0 18px; 
+    font-size:18px; 
+    color:var(--text); 
+    font-weight:600;
+  }
+
+  .group{
+    width:100%; 
+    position:relative; 
+    margin-bottom:12px;
+  }
+  .group input{
+    width:100%; 
+    height:38px; 
+    padding:0 12px 0 36px;
+    border:1px solid #e6e6e6; 
+    border-radius:6px; 
+    background:#fff;
+    font-size:13.5px; 
+    color:#222;
+  }
+  .group input::placeholder{
+    color:#a9a9a9;
+  }
+  .group i{
+    position:absolute; 
+    left:10px; 
+    top:50%; 
+    transform:translateY(-50%);
+    color:#a4a4a4; 
+    font-size:13.5px;
+  }
+
+  .btn{
+    width:100%; 
+    height:38px; 
+    border:0; border-radius:6px;
+    background:var(--btn); color:#fff; font-weight:600; cursor:pointer;
+    margin:6px 0 10px; 
+    transition:.2s;
+  }
+  .btn:hover{
+    background:var(--btn-hover);
+  }
+
+  .or{
+    color:var(--muted); 
+    font-size:13px; 
+    margin:6px 0 10px;
+  }
+
+  .social{
+    display:flex; 
+    gap:12px; 
+    margin-bottom:12px;
+  }
+  .social a{
+    width:34px; 
+    height:34px; 
+    border-radius:50%; 
+    display:grid; 
+    place-items:center;
+    background:#fff; 
+    border:1px solid #e7e7e7; 
+      color:#4b4b4b; text-decoration:none;
+  }
+  .social a:hover{color:var(--btn)}
+
+  .foot{
+    font-size:12.5px; 
+    color:#555
+    }
+  .foot a{
+    color:var(--btn); 
+    text-decoration:none; 
+    font-weight:600
+    }
+
+  
+  @media (max-width: 980px){
+    :root{
+         --w: 92vw; 
+         --h: auto;
+        }
+    .frame{
+        flex-direction:column;
+        }
+    .left{
+        height:520px;
+        }
+    .right{
+        width:100%;
+        }
+  }
+</style>
+</head>
+<body>
+
+  <div class="frame">
+   
+    <div class="left">
+
+      <!-- 1. big gift -->
+      <img class="piece gift-big"
+           src="images.html/pngtree-pink-glowing-gift-box-outlined-png-image_10202782 - Copy.png"
+           alt="Gift Big">
+
+      <!-- 3. cake (half-octagon downward) -->
+      <img class="piece half cake"
+           src="images.html/Birthday_Desk-28-03 - Copy.webp"
+           alt="Cake">
+
+      <!-- 4. flowers -->
+      <img class="piece flowers"
+           src="images.html/beautiful-pink-roses-glass-vase-arrangement_1 - Copy.webp"
+           alt="Flowers">
+
+      <!-- 5. photo collage box -->
+      <img class="piece photobox"
+           src="images.html/OIP (46) - Copy.jpeg"
+           alt="Photobox">
+
+      <!-- 6. tv clock -->
+      <img class="piece tv"
+           src="images.html/OIP (47) - Copy.jpeg"
+           alt="TV Clock">
+
+      <!-- 7. blue transparent gift (bottom-left) -->
+      <img class="piece bluebox"
+           src="images.html/glowing-blue-transparent-box_952693-160 - Copy.jpg"
+           alt="Blue Box">
+
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="right">
+      <div class="logo"><i class="fa-solid fa-gift"></i> Heartfelt Hues</div>
+      <h2>Sign Up</h2>
+
+      <form action="#" method="post" style="width:100%; max-width:360px">
+        <div class="group">
+          <i class="fa-regular fa-user"></i>
+          <input type="text" placeholder="Name" required>
+        </div>
+
+        <div class="group">
+          <i class="fa-solid fa-phone"></i>
+          <input type="tel" placeholder="Mobile No" required>
+        </div>
+
+        <div class="group">
+          <i class="fa-regular fa-envelope"></i>
+          <input type="email" placeholder="Email" required>
+        </div>
+
+        <div class="group">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" placeholder="Password" required>
+        </div>
+
+        <div class="group">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" placeholder="Confirm Password" required>
+        </div>
+
+        <button class="btn" type="submit">Signup</button>
+
+        <div class="or">or</div>
+
+        <div class="social">
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+
+        <div class="foot">Already have account? <a href="Login.html">Login</a></div>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>

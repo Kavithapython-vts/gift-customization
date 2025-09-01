@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fde6f0; /* Outside background */
+    }
+    /* Header */
+    header {
+      background-color: white;
+      color:#000;
+      padding: 10px 30px;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .navbar-nav .nav-link {
+      color: #000;
+      font-weight: 500;
+      margin: 0 15px;
+    }
+    .nav-link:hover{
+        color:#ff4da6;
+    }
+    .navbar-nav .nav-link.active {
+      color: #ff4da6;
+      font-weight: bold;
+    }
+    .btn-login {
+      background: #ff4da6;
+      color: #fff;
+      border-radius: 25px;
+      padding: 6px 20px;
+      border: none;
+      font-weight: 500;
+    }
+    .icon-btn {
+      background: none;
+      border: none;
+      margin-left: 10px;
+      font-size: 1.2rem;
+    }
+    .icon-btn:hover{
+        color:#ff4da6;
+    }
+    .icon-btn.active{
+        color:#ff4da6;
+    }
+    .account-container {
+      background-color: #fde6f0; /* Light pink */
+      border-radius: 6px;
+      padding: 30px;
+      margin: 30px auto;
+      max-width: 1200px;
+    }
+    .left-section h4 {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .account-btn {
+      display: block;
+      width: 200px;
+      margin-bottom: 12px;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 10px;
+      text-align: center;
+      font-weight: 500;
+      box-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .account-btn:hover {
+      background-color: #f1f1f1;
+    }
+    .account-btn.active {
+      background-color: #ff4fb3;
+      color: #fff;
+    }
+    .card {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      position: relative;
+    }
+    .card img {
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+      height: 200px;
+      object-fit: cover;
+    }
+    .wishlist-heart {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      border-radius: 50%;
+      padding: 6px;
+      font-size: 18px;
+    }
+    .card-body h5 {
+      font-size: 18px;
+      font-weight: 600;
+    }
+    .price {
+      font-size: 20px;
+      font-weight: 700;
+    }
+    .rating {
+      font-size: 16px;
+      color: #ffa500;
+      margin-left: 8px;
+    }
+    .feature {
+      font-size: 14px;
+      color: #555;
+      margin-top: 5px;
+    }
+    .feature i {
+      margin-right: 6px;
+      color: #ff4fb3;
+    }
+    .btn-view {
+      background: #ff4fb3;
+      color: #fff;
+      font-weight: 600;
+      width: 100%;
+      border-radius: 6px;
+      padding: 8px;
+      margin-top: 15px;
+      transition: 0.3s;
+    }
+    .btn-view:hover {
+      background: #e63fa0;
+    }
+.wishlist-heart i {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.wishlist-heart i.active {
+  color: red;
+}
+
+    a{
+        text-decoration: none;
+        color:black;
+    }
+  </style>
+</head>
+<body>
+    <!-- Header -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="images.html/pngtree-pink-glowing-gift-box-outlined-png-image_10202782 - Copy.png" alt="Logo">
+          <span class="ms-2 fw-bold text-pink" style="color:#e75480;font-size:1.3rem;">Heartfelt Hues</span>
+        </a>
+        <!-- Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Nav links -->
+        <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contactpage.html">Contact</a></li>
+          </ul>
+        </div>
+        <!-- Login + Icons -->
+        <div class="d-flex align-items-center">
+          <a href="Login.html"><button class="btn-login">Login</button></a>
+          <a href="loginaccount page.html"><button class="icon-btn active"><i class="bi bi-person"></i></button></a>
+          <a href="cartpage.html"><button class="icon-btn"><i class="bi bi-bag"></i></button></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+<div class="container account-container">
+  <div class="row">
+    
+    <!-- Left Section -->
+    <div class="col-md-3 left-section">
+      <h4>Account</h4>
+      <a href="wishlistpage.html" class="account-btn active">Wishlist</a>
+      <a href="trackpage.html" class="account-btn">Track Order</a>
+      <a href="terms&condition.html" class="account-btn">Terms &amp; Conditions</a>
+      <a href="privacypage.html" class="account-btn">Privacy Policy</a>
+      <a href="#" class="account-btn">Manage Account</a>
+    </div>
+    
+    <!-- Right Section -->
+    <div class="col-md-9">
+      <div class="row g-4">
+        
+        <!-- Product Card 1 -->
+        <div class="col-md-6">
+          <div class="card">
+            <img src="images.html/p-birthday-fun-personalized-fridge-magnet-set-of-3-279095-m - Copy.webp" class="card-img-top" alt="Fridge Magnet">
+            <span class="wishlist-heart"><i class="fa fa-heart"></i></span>
+            <div class="card-body">
+              <h5>Personalized Fridge Magnet</h5>
+              <div class="d-flex align-items-center">
+                <span class="price">Rs.325</span>
+                <span class="rating">4.8 <i class="fa fa-star"></i></span>
+              </div>
+              <div class="feature"><i class="fa fa-gift"></i> Personalizable</div>
+              <div class="feature"><i class="fa fa-truck"></i> Same day Delivery</div>
+              <button class="btn btn-view">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="col-md-6">
+          <div class="card">
+            <img src="images.html/p-desk-calendar-with-wooden-stand-personalized-265441-m - Copy.webp" class="card-img-top" alt="Desk Calendar">
+            <span class="wishlist-heart"><i class="fa-regular fa-heart"></i></span>
+            <div class="card-body">
+              <h5>Customized Desk Calendar</h5>
+              <div class="d-flex align-items-center">
+                <span class="price">Rs.1025</span>
+                <span class="rating">4.8 <i class="fa fa-star"></i></span>
+              </div>
+              <div class="feature"><i class="fa fa-gift"></i> Personalizable</div>
+              <div class="feature"><i class="fa fa-truck"></i> Same day Delivery</div>
+              <button class="btn btn-view">View Details</button>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    
+  </div>
+</div>
+<!-- Footer Section -->
+<footer class="footer text-white pt-5" style="background-color:#ff4da6;">
+  <div class="container">
+
+    <!-- Top Row: Shipping & Return -->
+    <div class="row text-center mb-4">
+      <div class="col-md-6 mb-3 mb-md-0">
+        <i class="bi bi-truck fs-2"></i>
+        <h6 class="mt-2 fw-bold">Fast Shipping</h6>
+        <p class="mb-0">Fast shipping on all orders</p>
+      </div>
+      <div class="col-md-6">
+        <i class="bi bi-arrow-counterclockwise fs-2"></i>
+        <h6 class="mt-2 fw-bold">Easy Return</h6>
+        <p class="mb-0">We will arrange pickup if the product is defected or damaged</p>
+      </div>
+    </div>
+
+    <hr class="border-light">
+
+    <!-- Middle Row: Footer Links -->
+    <div class="row text-center text-md-start">
+      
+      <!-- Subscribe -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Subscribe</h6>
+        <p>Stay connected with our newest arrival</p>
+        <form class="d-flex flex-column">
+          <input type="email" class="form-control mb-2" placeholder="Email">
+          <button class="btn btn-light btn-sm fw-bold" type="submit">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="privacypage.html" class="text-white text-decoration-none">Privacy Policy</a></li>
+          <li><a href="terms&condition.html" class="text-white text-decoration-none">Terms & Conditions</a></li>
+          <li><a href="trackpage.html" class="text-white text-decoration-none">Track My Order</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Manage Account</a></li>
+        </ul>
+      </div>
+
+      <!-- Links -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-white text-decoration-none">About Us</a></li>
+          <li><a href="index.html#faqpage" class="text-white text-decoration-none">FAQ</a></li>
+          <li><a href="contactpage.html" class="text-white text-decoration-none">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Categories -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="birthdaypage.html" class="text-white text-decoration-none">Birthday</a></li>
+          <li><a href="anniversarypage.html" class="text-white text-decoration-none">Anniversary</a></li>
+          <li><a href="weddingpage.html" class="text-white text-decoration-none">Wedding</a></li>
+          <li><a href="home-living page.html" class="text-white text-decoration-none">Home & Living</a></li>
+          <li><a href="corporatepage.html" class="text-white text-decoration-none">Corporate</a></li>
+        </ul>
+      </div>
+
+
+      <!-- Contact -->
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Contact</h6>
+        <p class="mb-1"><i class="bi bi-telephone"></i> 9087654321</p>
+        <p class="mb-1"><i class="bi bi-envelope"></i> hi@hearty.com</p>
+        <h6 class="fw-bold mt-3">Follow us</h6>
+        <a href="#" class="text-white me-2"><i class="bi bi-facebook fs-5"></i></a>
+        <a href="#" class="text-white me-2"><i class="bi bi-twitter fs-5"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-instagram fs-5"></i></a>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center py-3 mt-3 border-top">
+      <p class="mb-0">Copyrights © 2014 Heartfelt Hues. All rights reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll(".wishlist-heart i").forEach(function(icon) {
+    icon.addEventListener("click", function() {
+      icon.classList.toggle("fa-regular");
+      icon.classList.toggle("fa-solid");
+      icon.classList.toggle("active");
+    });
+  });
+</script>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const faqSection = document.getElementById("faqpage");
+
+    // Hide FAQ by default
+    faqSection.style.display = "none";
+
+    // If URL contains #faqpage, show FAQ
+    if (window.location.hash === "#faqpage") {
+      faqSection.style.display = "block";
+      faqSection.scrollIntoView({ behavior: "smooth" });
+    }
+  });
+</script>
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
